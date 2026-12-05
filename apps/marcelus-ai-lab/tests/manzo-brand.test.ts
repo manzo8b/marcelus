@@ -8,6 +8,6 @@ test('MANZO header icon is a standalone text-free vector, with no legacy circula
   assert.ok(asset.includes('<svg') && asset.includes('<path'));
   assert.ok(!/<text(?:\s|>)/i.test(asset), 'Symbol asset must not contain a visible wordmark');
   assert.ok(navigation.includes("assetUrl('/media/manzo-mark.svg')"));
-  assert.ok(navigation.includes('MARCELUS '));
+  assert.ok(navigation.includes('PORTFOLIO '));
   assert.ok(!navigation.includes('<Aperture'));
 });

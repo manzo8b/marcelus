@@ -1,0 +1,28 @@
+name: Portfolio migration preflight
+on:
+  pull_request:
+    paths:
+      - 'apps/marcelus-ai-lab/**'
+      - '.github/workflows/migration-preflight.yml'
+permissions:
+  contents: read
+jobs:
+  future-url-build:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: apps/marcelus-ai-lab
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: apps/marcelus-ai-lab/.nvmrc
+          cache: npm
+          cache-dependency-path: apps/marcelus-ai-lab/package-lock.json
+      - run: npm ci
+      - run: npm test
+      - run: npm run typecheck
+      - run: npm run build
+        env:
+          NEXT_PUBLIC_SITE_ORIGIN: https://marcelojfc.github.io
+          NEXT_PUBLIC_BASE_PATH: /portfolio

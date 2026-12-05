@@ -6,7 +6,7 @@ test('shared footer uses real MANZO AI bull image and public cross-link',()=>{
  const layout=readFileSync('components/site-layout.tsx','utf8');
  assert.match(layout,/className="manzo-ecosystem-signature"/);
  assert.match(layout,/assetUrl\('\/media\/manzo-mark\.svg'\)/);
- assert.match(layout,/https:\/\/manzo8b\.github\.io\/manzo-ai\/it\//);
+ assert.match(layout,/https:\/\/marcelojfc\.github\.io\/manzo-ai\/it\//);
  assert.ok(layout.includes('<Navigation locale={locale} />'));
 });
 test('signature is not color-only, works dark and mobile, hidden in print',()=>{

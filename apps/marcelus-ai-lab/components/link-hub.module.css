@@ -1,4 +1,4 @@
-/* MARCELUS Link Hub — self-contained light editorial system */
+/* PORTFOLIO Link Hub — self-contained light editorial system */
 .hub{--h-ink:#141b2c;--h-muted:#59657b;--h-line:#dfe5f1;--h-blue:#315dea;max-width:1250px;margin:0 auto;padding:23px 0 0;color:var(--h-ink)}
 .hub a:focus-visible{outline:3px solid #164be5;outline-offset:5px}
 .hero{min-height:475px;border:1px solid #e2e8f5;border-radius:32px;position:relative;overflow:hidden;isolation:isolate;background:linear-gradient(120deg,#f7f9ff 0%,#f4f9ff 48%,#f9f4ff 100%);display:grid;grid-template-columns:1.18fr .82fr;align-items:center;padding:65px clamp(32px,5.2vw,78px)}

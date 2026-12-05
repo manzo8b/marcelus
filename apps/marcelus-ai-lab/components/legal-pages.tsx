@@ -44,7 +44,7 @@ const documents: Record<Locale, Record<LegalKind, PageCopy>> = {
       subtitle: 'Identità, natura del portfolio, limiti delle dimostrazioni e diritti sui materiali.',
       sections: [
         { heading: 'Natura del progetto', paragraphs: [
-          'MARCELUS è il portfolio personale di Marcelo Fernandez. Presenta lavori, servizi su progetto e un laboratorio indipendente, con strumenti ed esempi sviluppati anche con assistenza AI.',
+          'PORTFOLIO è il portfolio personale di Marcelo Fernandez. Presenta lavori, servizi su progetto e un laboratorio indipendente, con strumenti ed esempi sviluppati anche con assistenza AI.',
           'Il sito permette di conoscere il lavoro e chiedere informazioni via email o LinkedIn. Non gestisce ordini, acquisti, pagamenti o sottoscrizioni di contratti online. Disponibilità, ambito, tempi e condizioni di ogni collaborazione si concordano direttamente prima dell’avvio.',
         ] },
         { heading: 'Contenuti, esempi e limitazioni', paragraphs: [
@@ -128,7 +128,7 @@ const documents: Record<Locale, Record<LegalKind, PageCopy>> = {
       subtitle: 'Ownership, portfolio status, limitations of demonstrations and intellectual property.',
       sections: [
         { heading: 'Nature of the project', paragraphs: [
-          'MARCELUS is the personal portfolio of Marcelo Fernandez. It presents work, project-based services and an independent lab, including tools and examples developed with AI assistance.',
+          'PORTFOLIO is the personal portfolio of Marcelo Fernandez. It presents work, project-based services and an independent lab, including tools and examples developed with AI assistance.',
           'The website lets visitors explore the work and enquire by email or LinkedIn. It does not process orders, purchases, payments or online contract acceptance. Availability, scope, timing and terms are agreed directly before a collaboration begins.',
         ] },
         { heading: 'Content and limitations', paragraphs: [
@@ -212,7 +212,7 @@ const documents: Record<Locale, Record<LegalKind, PageCopy>> = {
       subtitle: 'Responsabilidad del sitio, naturaleza del portafolio, límites de las demostraciones y propiedad intelectual.',
       sections: [
         { heading: 'Naturaleza del proyecto', paragraphs: [
-          'MARCELUS es el portafolio personal de Marcelo Fernandez. Presenta trabajos, servicios por proyecto y un laboratorio independiente, con herramientas y ejemplos desarrollados con asistencia de IA.',
+          'PORTFOLIO es el portafolio personal de Marcelo Fernandez. Presenta trabajos, servicios por proyecto y un laboratorio independiente, con herramientas y ejemplos desarrollados con asistencia de IA.',
           'El sitio permite conocer el trabajo y solicitar información por email o LinkedIn. No tramita pedidos, compras, pagos ni aceptación de contratos en línea. La disponibilidad, el alcance, los plazos y las condiciones se acuerdan directamente antes de empezar.',
         ] },
         { heading: 'Contenidos y límites', paragraphs: [
@@ -297,7 +297,7 @@ export function LegalPage({ locale, kind }: { locale: Locale; kind: LegalKind })
   const l = labels[locale];
   return (
     <article className="mx-auto max-w-[840px] py-12">
-      <p className="eyebrow">MARCELUS AI LAB / LEGAL</p>
+      <p className="eyebrow">PORTFOLIO / LEGAL</p>
       <h1 className="mt-3">{copy.title}</h1>
       <p className="lead">{copy.subtitle}</p>
       <p className="mt-5 text-sm text-[var(--muted)]">{kind==='notice'?(locale==='it'?'Ultimo aggiornamento: 5 novembre 2026':locale==='es'?'Última actualización: 5 de noviembre de 2026':'Last updated: 5 November 2026'):l.updated}</p>

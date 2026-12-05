@@ -1,4 +1,4 @@
-MARCELUS AI LAB — SCHEDA PER SCRIVERE ISTRUZIONI AI
+PORTFOLIO — SCHEDA PER SCRIVERE ISTRUZIONI AI
 Risorsa gratuita, v1.0 — Italiano
 
 1. OBIETTIVO
@@ -44,5 +44,5 @@ Come migliorare la richiesta? _______
 NOTA
 Le istruzioni precise aiutano la verifica ma non garantiscono l'accuratezza delle risposte. Non inserire informazioni private senza autorizzazione.
 
-Modello gratuito e modificabile. MARCELUS AI LAB
-https://manzo8b.github.io/marcelus/it/resources/
+Modello gratuito e modificabile. PORTFOLIO
+https://marcelojfc.github.io/portfolio/it/resources/

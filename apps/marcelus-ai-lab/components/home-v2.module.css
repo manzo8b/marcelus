@@ -1,4 +1,4 @@
-/* MARCELUS · 2026 portfolio: product clarity, documentary content unchanged. */
+/* PORTFOLIO · 2026 portfolio: product clarity, documentary content unchanged. */
 .home{--v2-ink:var(--ink);--v2-sub:var(--muted);--v2-panel:var(--canvas);--v2-paper:var(--surface);--v2-hairline:var(--line);--v2-iris:var(--lab-blue);color:var(--ink)}
 .home :is(h1,h2,h3){letter-spacing:-.045em;text-wrap:balance}
 .eyebrow{display:flex;align-items:center;gap:8px;font-size:11px;font-weight:700;letter-spacing:.13em;line-height:1.6;text-transform:uppercase;color:var(--lab-blue)}

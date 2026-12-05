@@ -27,7 +27,7 @@ export function Navigation({ locale }: { locale: Locale }) {
   function active(href: string) { const clean = unlocalizedPath(path); return href === '/' ? clean === '/' : clean.startsWith(href.replace(/\/$/, '')); }
   return <header className="site-header">
     <div className="header-inner">
-      <Link href={localizedPath('/', locale)} className="brand" aria-label="Marcelus — Marcelo Fernandez"><img className="brand-symbol" src={assetUrl('/media/manzo-mark.svg')} alt="" aria-hidden="true" width={35} height={34} /><span>MARCELUS <span className="brand-detail">{profile.name}</span></span></Link>
+      <Link href={localizedPath('/', locale)} className="brand" aria-label="Portfolio — Marcelo Fernandez"><img className="brand-symbol" src={assetUrl('/media/manzo-mark.svg')} alt="" aria-hidden="true" width={35} height={34} /><span>PORTFOLIO <span className="brand-detail">{profile.name}</span></span></Link>
       <nav id="main-navigation" aria-label={t(locale, 'Main navigation')} className={`main-nav ${open ? 'is-open' : ''}`}>
         {links.map(([href, label]) => <Link key={href} href={localizedPath(href, locale)} aria-current={active(href) ? 'page' : undefined} onClick={() => setOpen(false)}>{c.nav[label]}</Link>)}
         <Link className="nav-link-hub" href={localizedPath('/links/', locale)} aria-current={active('/links/') ? 'page' : undefined} onClick={() => setOpen(false)}>Link Hub</Link>

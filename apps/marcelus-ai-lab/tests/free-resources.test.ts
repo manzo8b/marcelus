@@ -11,7 +11,7 @@ for (const locale of ['en', 'it', 'es'] as const) {
       const filename = path.join(root, name + '-' + locale + '.txt');
       assert.ok(statSync(filename).isFile(), filename);
       const text = readFileSync(filename, 'utf8');
-      assert.ok(text.startsWith('MARCELUS AI LAB'), filename);
+      assert.ok(text.startsWith('PORTFOLIO'), filename);
       assert.ok(text.length > 500, filename);
       assert.ok(!text.includes('/Users/') && !text.includes('127.0.0.1'), filename);
     }

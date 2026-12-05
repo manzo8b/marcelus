@@ -12,13 +12,13 @@ const sitemap = readFileSync('app/sitemap.ts', 'utf8');
 
 test('every requested project and professional profile has an official destination', () => {
   const destinations = [
-    'https://manzo8b.github.io/manzo-ai/it/',
-    'https://manzo8b.github.io/risto-lab/',
-    'https://manzo8b.github.io/s-comodo/',
-    'https://manzo8b.github.io/Lune_X/',
-    'https://manzo8b.github.io/Torremolinos/',
+    'https://marcelojfc.github.io/manzo-ai/it/',
+    'https://marcelojfc.github.io/risto-lab/',
+    'https://marcelojfc.github.io/s-comodo/',
+    'https://marcelojfc.github.io/Lune_X/',
+    'https://marcelojfc.github.io/Torremolinos/',
     'https://www.villapitosfori.com/',
-    'https://github.com/manzo8b',
+    'https://github.com/marcelojfc',
     'https://www.agensi.io/creators/marcelo-javier-fernandez-caballero',
     'https://www.linkedin.com/in/marcelo-fernandez-cab/',
   ];

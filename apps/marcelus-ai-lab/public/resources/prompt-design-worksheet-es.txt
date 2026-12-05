@@ -1,4 +1,4 @@
-MARCELUS AI LAB — FICHA PARA DISEÑAR INSTRUCCIONES DE IA
+PORTFOLIO — FICHA PARA DISEÑAR INSTRUCCIONES DE IA
 Recurso gratuito, v1.0 — Español
 
 1. OBJETIVO
@@ -44,5 +44,5 @@ Revisa la respuesta según [CRITERIOS DE ACEPTACIÓN]."
 NOTA
 Las instrucciones claras facilitan comprobar las respuestas, pero no garantizan exactitud. No compartas datos confidenciales sin permiso.
 
-Plantilla gratuita y editable. MARCELUS AI LAB
-https://manzo8b.github.io/marcelus/es/resources/
+Plantilla gratuita y editable. PORTFOLIO
+https://marcelojfc.github.io/portfolio/es/resources/

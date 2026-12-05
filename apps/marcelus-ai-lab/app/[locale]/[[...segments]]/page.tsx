@@ -36,7 +36,7 @@ export async function generateMetadata({ params }: Props) {
   }
   if (route === 'projects') return pageMetadata('/projects/',locale,`${presentation[locale].nav.projects} — ${profile.name}`,locale==='it'?'Siti web, istruzioni AI e formazione pratica: esplora lavori pubblicati e progetti documentati di Marcelo Fernandez.':'Sitios web, instrucciones de IA y formación práctica: explora trabajos publicados y proyectos documentados de Marcelo Fernandez.');
   if (route === 'links') {
-    return pageMetadata('/links/', locale, locale === 'it' ? 'Tutti i progetti e profili — MARCELUS' : 'Todos los proyectos y perfiles — MARCELUS', locale === 'it' ? 'Tutti i progetti di Marcelo Fernandez: MANZO AI, RISTO-LAB, S-COMODO, Lune_X, Torremolinos, Villa All’Ombra dei Pitosfori, GitHub, Agensi e LinkedIn.' : 'Todos los proyectos de Marcelo Fernandez: MANZO AI, RISTO-LAB, S-COMODO, Lune_X, Torremolinos, Villa All’Ombra dei Pitosfori, GitHub, Agensi y LinkedIn.');
+    return pageMetadata('/links/', locale, locale === 'it' ? 'Tutti i progetti e profili — PORTFOLIO' : 'Todos los proyectos y perfiles — PORTFOLIO', locale === 'it' ? 'Tutti i progetti di Marcelo Fernandez: MANZO AI, RISTO-LAB, S-COMODO, Lune_X, Torremolinos, Villa All’Ombra dei Pitosfori, GitHub, Agensi e LinkedIn.' : 'Todos los proyectos de Marcelo Fernandez: MANZO AI, RISTO-LAB, S-COMODO, Lune_X, Torremolinos, Villa All’Ombra dei Pitosfori, GitHub, Agensi y LinkedIn.');
   }
   if (route === 'resources') {
     return pageMetadata('/resources/', locale, locale === 'it' ? 'Risorse gratuite' : 'Recursos gratuitos', locale === 'it' ? 'Checklist e modelli gratuiti per risposte AI, istruzioni più chiare e lezioni. Download diretto senza registrazione.' : 'Plantillas gratuitas para revisar respuestas de IA, escribir instrucciones y planificar clases. Descarga directa sin registro.');
@@ -56,7 +56,7 @@ export async function generateMetadata({ params }: Props) {
       it: { notice: 'Informazioni legali', privacy: 'Informativa sulla privacy', cookies: 'Cookie e tecnologie locali' },
       es: { notice: 'Aviso legal', privacy: 'Política de privacidad', cookies: 'Cookies y tecnologías locales' },
     } as const;
-    return pageMetadata(`/${route}/`, locale, titles[locale][legalKind], locale === 'it' ? 'Informazioni legali e privacy del portfolio personale MARCELUS AI LAB.' : 'Información legal y de privacidad del portafolio personal MARCELUS AI LAB.');
+    return pageMetadata(`/${route}/`, locale, titles[locale][legalKind], locale === 'it' ? 'Informazioni legali e privacy del portfolio personale PORTFOLIO.' : 'Información legal y de privacidad del portafolio personal PORTFOLIO.');
   }
   const project = projects.find(item => route === `projects/${item.id}`);
   const item = caseStudies.find(item => route === `cases/${item.id}`);

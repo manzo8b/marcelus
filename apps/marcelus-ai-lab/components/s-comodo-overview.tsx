@@ -16,7 +16,7 @@ const content = {
     ],
     site: 'Visit the independent publication',
     back: 'Back to projects',
-    note: 'This project has its own editorial identity. Its published articles do not represent the position of MARCELUS AI LAB.',
+    note: 'This project has its own editorial identity. Its published articles do not represent the position of PORTFOLIO.',
   },
   it: {
     label: 'PROGETTO EDITORIALE INDIPENDENTE',
@@ -30,7 +30,7 @@ const content = {
     ],
     site: 'Visita la testata indipendente',
     back: 'Torna ai progetti',
-    note: 'S-COMODO mantiene una propria identità editoriale. Gli articoli pubblicati non rappresentano automaticamente la posizione di MARCELUS AI LAB.',
+    note: 'S-COMODO mantiene una propria identità editoriale. Gli articoli pubblicati non rappresentano automaticamente la posizione di PORTFOLIO.',
   },
   es: {
     label: 'PROYECTO EDITORIAL INDEPENDIENTE',
@@ -44,7 +44,7 @@ const content = {
     ],
     site: 'Visitar la publicación independiente',
     back: 'Volver a proyectos',
-    note: 'S-COMODO mantiene una identidad editorial propia. Sus artículos publicados no representan automáticamente la posición de MARCELUS AI LAB.',
+    note: 'S-COMODO mantiene una identidad editorial propia. Sus artículos publicados no representan automáticamente la posición de PORTFOLIO.',
   },
 } as const;
 
@@ -55,7 +55,7 @@ export function SComodoOverview({ locale = 'en' }: { locale?: Locale }) {
     <div className="project-title"><Newspaper size={25} aria-hidden="true"/><p className="eyebrow">{c.label}</p></div>
     <h1>{c.title}</h1>
     <p className="lead">{c.intro}</p>
-    <p><a href="https://manzo8b.github.io/s-comodo/" target="_blank" rel="noopener noreferrer" className="button">{c.site} ↗</a></p>
+    <p><a href="https://marcelojfc.github.io/s-comodo/" target="_blank" rel="noopener noreferrer" className="button">{c.site} ↗</a></p>
     <p style={{display:'inline-flex',alignItems:'center',gap:'8px',marginTop:'22px',padding:'8px 15px',borderRadius:'999px',border:'1px solid var(--line)',fontSize:'13px'}}><CircleAlert size={16} aria-hidden="true"/>{c.status}</p>
     <div className="project-detail-grid" style={{marginTop:'42px'}}>
       <section>
