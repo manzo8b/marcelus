@@ -10,6 +10,8 @@ on:
 
 permissions:
   contents: write
+  pages: write
+  id-token: write
 
 concurrency:
   group: marcelus-ai-lab-publication
@@ -20,6 +22,9 @@ jobs:
     # A main commit is not permission to publish unless its subject contains [publish-site].
     if: github.event_name == 'workflow_dispatch' || contains(github.event.head_commit.message, '[publish-site]')
     runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - name: Checkout full source
         uses: actions/checkout@v4
@@ -106,6 +111,8 @@ jobs:
           cv_sha="$(sha256sum out/cv/CV_Marcelo_Fernandez_IT.pdf | cut -d' ' -f1)"
           test "$cv_sha" = "c737892d5aeec7ffc479a72769c750e235899a1343994145ac7aa725b3bc2189"
           node -e 'const fs=require("node:fs");const r={version:"0.3.1",sourceCommit:process.env.GITHUB_SHA,sourceBranch:"main",siteOrigin:"https://manzo8b.github.io",basePath:"/marcelus",builtAt:new Date().toISOString(),nodeVersion:process.version,publicCvSha256:process.argv[1]};fs.writeFileSync("out/deployment.json",JSON.stringify(r,null,2)+"\n");' "$cv_sha"
+      - name: Apply verified address compatibility
+        run: python3 migration/apply_legacy_overlay.py --site apps/marcelus-ai-lab/out --repository marcelus --verify-targets
       - name: Publish to existing gh-pages branch without rewriting history
         shell: bash
         run: |
@@ -124,3 +131,12 @@ jobs:
           fi
           git -C "$publish_dir" commit -m "release: approved MARCELUS AI LAB ${GITHUB_SHA:0:8}"
           git -C "$publish_dir" push origin HEAD:gh-pages
+      - name: Configure GitHub Pages
+        uses: actions/configure-pages@v5
+      - name: Upload legacy compatibility website
+        uses: actions/upload-pages-artifact@v4
+        with:
+          path: apps/marcelus-ai-lab/out
+      - name: Deploy legacy compatibility website
+        id: deployment
+        uses: actions/deploy-pages@v4
