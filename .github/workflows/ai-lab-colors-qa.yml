@@ -1,4 +1,4 @@
-name: MARCELUS Pedagogical Colors QA
+name: Portfolio Pedagogical Colors QA
 
 on:
   pull_request:
@@ -16,7 +16,7 @@ permissions:
 
 jobs:
   audit:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 25
     steps:
       - uses: actions/checkout@v4
@@ -38,7 +38,7 @@ jobs:
         working-directory: apps/marcelus-ai-lab
         env:
           NEXT_PUBLIC_SITE_ORIGIN: https://marcelojfc.github.io
-          NEXT_PUBLIC_BASE_PATH: /portfolio-v-v01
+          NEXT_PUBLIC_BASE_PATH: /portfolio
         run: npm run build
       - name: Browser dependencies
         run: |
@@ -49,10 +49,10 @@ jobs:
         run: |
           set -euo pipefail
           mkdir -p .preview
-          ln -s "$GITHUB_WORKSPACE/apps/marcelus-ai-lab/out" .preview/portfolio-v-v01
+          ln -s "$GITHUB_WORKSPACE/apps/marcelus-ai-lab/out" .preview/portfolio
           python3 -m http.server 8765 --bind 127.0.0.1 --directory .preview >/tmp/portfolio-preview.log 2>&1 &
           for attempt in 1 2 3 4 5 6 7 8 9 10; do
-            curl -fsS http://127.0.0.1:8765/portfolio-v-v01/it/ >/dev/null && break
+            curl -fsS http://127.0.0.1:8765/portfolio/it/ >/dev/null && break
             sleep 1
           done
           python3 apps/marcelus-ai-lab/scripts/color-browser-smoke.py
