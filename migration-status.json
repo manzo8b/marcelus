@@ -1,0 +1,8 @@
+{
+  "repository": "marcelus",
+  "html_redirects": 69,
+  "retained_local_app_routes": [],
+  "http_301": false,
+  "target_verification": true,
+  "assets_preserved": true
+}

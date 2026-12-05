@@ -1,10 +1,10 @@
 {
   "version": "0.3.1",
-  "sourceCommit": "3a8160c8b20909eae465662f6568abd2c9abad21",
+  "sourceCommit": "664dcbed856a1e3c3103b92310914539cef52294",
   "sourceBranch": "main",
   "siteOrigin": "https://manzo8b.github.io",
   "basePath": "/marcelus",
-  "builtAt": "2026-11-15T15:00:09.984Z",
+  "builtAt": "2026-12-05T09:31:31.135Z",
   "nodeVersion": "v24.16.0",
   "publicCvSha256": "c737892d5aeec7ffc479a72769c750e235899a1343994145ac7aa725b3bc2189"
 }
