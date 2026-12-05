@@ -1,4 +1,4 @@
-name: Publish approved MARCELUS AI LAB release
+name: Publish approved PORTFOLIO release
 
 on:
   push:
@@ -10,6 +10,8 @@ on:
 
 permissions:
   contents: write
+  pages: write
+  id-token: write
 
 concurrency:
   group: marcelus-ai-lab-publication
@@ -20,6 +22,9 @@ jobs:
     # A main commit is not permission to publish unless its subject contains [publish-site].
     if: github.event_name == 'workflow_dispatch' || contains(github.event.head_commit.message, '[publish-site]')
     runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - name: Checkout full source
         uses: actions/checkout@v4
@@ -122,5 +127,14 @@ jobs:
             echo "No website changes to publish"
             exit 0
           fi
-          git -C "$publish_dir" commit -m "release: approved MARCELUS AI LAB ${GITHUB_SHA:0:8}"
+          git -C "$publish_dir" commit -m "release: approved PORTFOLIO ${GITHUB_SHA:0:8}"
           git -C "$publish_dir" push origin HEAD:gh-pages
+      - name: Configure GitHub Pages
+        uses: actions/configure-pages@v5
+      - name: Upload verified public website
+        uses: actions/upload-pages-artifact@v4
+        with:
+          path: apps/marcelus-ai-lab/out
+      - name: Deploy verified public website
+        id: deployment
+        uses: actions/deploy-pages@v4
